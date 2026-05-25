@@ -12,13 +12,13 @@ export class CreateUserDto {
     @IsNotEmpty({message: 'Le nom est requis'})
     @MaxLength(10)
     @MinLength(2)
-    name?: string;
+    name: string;
 
     @IsEmail({}, {message: 'Le mail doit être valide'})
     @IsNotEmpty({message: 'Le mail est requis'})
-    email?: string;
+    email: string;
 
     @IsEnum(['admin', 'user'], {message: 'Le role doit etre admin ou user'})
     @IsNotEmpty({message: 'Le role est requis'})
-    role?: 'admin' | 'user'
+    role: 'admin' | 'user'
 }
