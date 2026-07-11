@@ -6,7 +6,7 @@ import { UpdateUserDto } from './dto/update-user.dto';
 
 @Injectable()
 export class UsersService {
-    private users: User[] = [
+    private users: User[] = [   
         { id: 1, name: 'John', email: 'john.doe@example.com', role: 'admin' },
         { id: 2, name: 'Jane', email: 'jane.doe@example.com', role: 'user' },
         { id: 3, name: 'Bob', email: 'bob.smith@example.com', role: 'user' },

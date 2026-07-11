@@ -1,6 +1,8 @@
 import { Injectable } from '@nestjs/common';
 import { DatabaseService } from 'src/database/database.service';
 import type {Prisma, Role} from '@prisma/client'
+
+
 @Injectable()
 export class UserappService {
 
